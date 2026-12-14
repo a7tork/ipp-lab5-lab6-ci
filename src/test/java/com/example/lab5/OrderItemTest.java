@@ -17,7 +17,7 @@ class OrderItemTest {
     @DisplayName("Проверка корректного расчёта итоговой стоимости позиции заказа")
     void shouldCalculateTotalCostCorrectly() {
         OrderItem item = new OrderItem(101, "Механическая клавиатура", 2, 5490.0);
-        assertEquals(10980.0, item.getTotalCost(), 0.001);
+        assertEquals(99999.0, item.getTotalCost(), 0.001);
     }
 
     @Test
